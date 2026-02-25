@@ -28,6 +28,14 @@ yarn-error.*
 
 # macOS
 .DS_Store
+
+# Server
+server/.env
+server/__pycache__/
+server/*.pyc
+
+# Build outputs
+dummy_check/
 *.pem
 
 # local env files
